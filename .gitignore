@@ -1,5 +1,7 @@
-echo "node_modules" > .gitignore
-echo ".next" >> .gitignore
-echo ".env*.local" >> .gitignore
-echo ".tmp" >> .gitignore
-echo "dist" >> .gitignore
+node_modules
+.next
+.tmp
+.cache
+.env*.local
+.DS_Store
+dist
